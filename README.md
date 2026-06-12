@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently studying B.Tech (AI & DS) at SIMATS Engineering, Chennai<br>I'm am an full-stack developer<br>I was starting my journey mow in the field of AI\ML<br>I have developed many applications and web apps<br>I am an good problem solver<br>
+I'm currently studying B.Tech (AI & DS) at SIMATS Engineering, Chennai<br>I'm am an Data Scientist<br>I was starting my journey mow in the field of AI\ML<br>I have developed many applications and web apps<br>I am an good problem solver<br>
 
 
 ## 🌐 Socials:
