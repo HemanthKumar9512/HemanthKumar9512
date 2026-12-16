@@ -1,6 +1,6 @@
 # Hi, I'm Hemanth Kumar S 👋
 
-**AI & Data Science undergrad (SIMATS, Chennai · CGPA 9.55)** building LLM applications, computer-vision services and data pipelines.
+**AI & Data Science undergrad (SIMATS, Chennai · CGPA 9.60)** building LLM applications, computer-vision services and data pipelines.
 Open to **AI / ML / Data Engineer internships** — Chennai, Bangalore or remote.
 
 - 💼 ML Intern @ Istudio Technologies (2026): deployed 2 models to GCP and Oracle Cloud as REST APIs
