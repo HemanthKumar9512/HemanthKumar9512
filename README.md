@@ -4,7 +4,7 @@
 
 ### AI Engineer · Agentic RAG · Scientific ML · Computer Vision
 
-B.Tech AI & Data Science @ SIMATS Engineering, Chennai · CGPA 9.55/10 (top of cohort)
+B.Tech AI & Data Science @ SIMATS Engineering, Chennai · CGPA 9.60/10 (top of cohort)
 
 I build AI systems that are **measured, not just demoed**: retrieval pipelines with ablations,
 agents with hard guardrails, and models that recover equations you can check by hand.
