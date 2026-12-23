@@ -1,27 +1,91 @@
-# Hi, I'm Hemanth Kumar S 👋
+<div align="center">
 
-**AI & Data Science undergrad (SIMATS, Chennai · CGPA 9.60)** building LLM applications, computer-vision services and data pipelines.
-Open to **AI / ML / Data Engineer internships** — Chennai, Bangalore or remote.
+# Hemanth Kumar S
 
-- 💼 ML Intern @ Istudio Technologies (2026): deployed 2 models to GCP and Oracle Cloud as REST APIs
-- 🏆 3rd place, Tech Devarena national hackathon · Top 14 / 70, International Protothon
-- 📜 Oracle Cloud Infrastructure Generative AI Professional
+### AI Engineer · Agentic RAG · Scientific ML · Computer Vision
 
-## 🔧 Featured projects
+B.Tech AI & Data Science @ SIMATS Engineering, Chennai · CGPA 9.55/10 (top of cohort)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [EduVerse AI](https://github.com/HemanthKumar9512/Eduverse-Application) | Multi-agent LLM learning platform with RAG over uploaded documents | FastAPI · Gemini · RAG · Next.js |
-| [OMNIVIS](https://github.com/HemanthKumar9512/OMNIVIS-App) | Real-time computer-vision service: detection, tracking, pose over WebSockets | FastAPI · YOLOv8 · OpenCV · Docker |
-| [Attendance Tracker](https://github.com/HemanthKumar9512/Attendance-Tracker) | Face-recognition attendance system (~94% accuracy, 200 students) | OpenCV · SQLite · Tkinter |
-| _Coming soon_ | Agentic RAG assistant with evaluation · Airflow + dbt data pipeline | |
+I build AI systems that are **measured, not just demoed**: retrieval pipelines with ablations,
+agents with hard guardrails, and models that recover equations you can check by hand.
 
-## 🧰 Tech
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemanth-kumar-s-b02561228/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venki009512@gmail.com)
+![Open to internships](https://img.shields.io/badge/Open_to-AI%2FML%20%26%20Data%20internships-2ea44f?style=for-the-badge)
 
-**Languages:** Python · SQL · C++ · TypeScript
-**ML / AI:** PyTorch · TensorFlow · scikit-learn · OpenCV · YOLOv8 · LLMs / RAG
-**Backend & data:** FastAPI · Docker · PostgreSQL · MySQL · GCP · Oracle Cloud
+</div>
 
-## 📫 Contact
+---
 
-[LinkedIn](https://www.linkedin.com/in/hemanth-kumar-s-b02561228/) · venki009512@gmail.com
+## 🚀 Featured work
+
+### ⚖️ [TaxMitra](https://github.com/HemanthKumar9512/TaxMitra): agentic RAG for Indian GST & income tax
+
+An assistant that answers only from **31 official government PDFs (1,405 chunks)**, cites the
+document and page for every claim, and refuses when the documents don't hold the answer.
+
+- **Hybrid retrieval:** bge-small dense + BM25, fused with RRF, reranked by a bge cross-encoder
+- **Measured gain:** reranking raised **Hit@5 from 82.9% (vector only) to 94.3%**, and MRR@5 from 0.655 to 0.784, on a hand-verified 40-question eval set
+- **Agent guardrails:** LangGraph loop with a hard tool budget; invented citations are stripped automatically; safe AST calculator (no `eval`)
+- **Production habits:** FastAPI + Streamlit, Docker Compose, structured logs, 52 offline tests, CI
+
+`LangGraph` `Qdrant` `sentence-transformers` `FastAPI` `Gemini / Groq` `Docker` `pytest`
+
+<br/>
+
+### ⚛️ [PhysLaws](https://github.com/HemanthKumar9512/PhysLaws): discovering physical laws from raw video
+
+<img align="right" width="230" src="https://github.com/HemanthKumar9512/PhysLaws/raw/main/precomputed/pendulum/rollout.gif" alt="PhysLaws pendulum rollout"/>
+
+Give it a video of a moving object. It tracks the object, learns the dynamics with a neural ODE,
+and outputs the **governing equation in physical units**, with no labels.
+
+- Recovered the **exact terms of the true law in 7 of 7 benchmark systems** (pendulum, spring, damped spring, Kepler orbits, two-body gravity)
+- Coefficient error from **0.06%** (inverse-square orbit) to **3.1%** (two bodies); pendulum: `θ̈ = −9.80 sin θ` (0.10%)
+- Symmetry-constrained sparse regression, a differentiable RK4 integrator, bootstrap confidence intervals and held-out forecasting
+
+`PyTorch` `Neural ODE` `SINDy` `OpenCV` `FastAPI`
+
+<br clear="right"/>
+
+### 🎓 [EduVerse AI](https://github.com/HemanthKumar9512/Eduverse-Application): multi-agent LLM learning platform
+
+A FastAPI backend that routes requests to 10 specialised Gemini agents (RAG tutor, document Q&A,
+career matcher, research-gap analyser), streams answers to a Next.js UI, and deploys on free tiers.
+
+`FastAPI` `Gemini` `RAG` `JWT` `Next.js`
+
+### 👁️ [OMNIVIS](https://github.com/HemanthKumar9512/OMNIVIS-App): real-time computer vision service
+
+Streams live camera frames over WebSockets through YOLOv8 detection and tracking to a React
+dashboard. Dockerised, with Prometheus metrics.
+
+`YOLOv8` `OpenCV` `WebSockets` `Docker` `Prometheus`
+
+---
+
+## 💼 Experience
+
+**Machine Learning Intern · Istudio Technologies** (Remote, Feb–Apr 2026)
+Raised classification accuracy by ~15% across 3 production datasets by rebuilding feature-engineering pipelines, and deployed 2 models to GCP and Oracle Cloud as REST APIs.
+
+## 🏆 Highlights
+
+- 🥉 3rd place (₹10,000), Tech Devarena 24-hour national hackathon (200+ teams)
+- 🌏 14th of 70 shortlisted teams (500+ applicants), International Protothon, DSU Bengaluru
+- 📜 Oracle Cloud Infrastructure Generative AI Professional · NPTEL Deep Learning (IIT Ropar)
+
+---
+
+## 🧰 Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,postgres,mysql,mongodb,gcp,git,github,linux,ts,cpp&perline=16" alt="Tech stack icons"/>
+</p>
+
+| Area | Tools |
+|---|---|
+| **LLMs & agents** | LangGraph, RAG (hybrid search, reranking), Gemini, Groq, prompt engineering, LLM-as-judge evaluation |
+| **ML / DL** | PyTorch, TensorFlow, scikit-learn, neural ODEs, sparse regression (SINDy), YOLOv8, OpenCV |
+| **Retrieval** | Qdrant, sentence-transformers, BM25, cross-encoders |
+| **Engineering** | FastAPI, Docker, GitHub Actions, pytest, PostgreSQL, GCP, Oracle Cloud |
