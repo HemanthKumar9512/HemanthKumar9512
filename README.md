@@ -2,12 +2,12 @@
 
 # Hemanth Kumar S
 
-### AI Engineer · Agentic RAG · Scientific ML · Computer Vision
+### AI Engineer · Agentic AI · RAG · Voice Agents · Scientific ML
 
 B.Tech AI & Data Science @ SIMATS Engineering, Chennai · CGPA 9.60/10 (top of cohort)
 
-I build AI systems that are **measured, not just demoed**: retrieval pipelines with ablations,
-agents with hard guardrails, and models that recover equations you can check by hand.
+I build AI systems that are **measured, not just demoed**: agents whose decisions are made by
+tested rules, retrieval pipelines with ablations, and models that recover equations you can check by hand.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hemanth-kumar-s-b02561228/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venki009512@gmail.com)
@@ -18,6 +18,24 @@ agents with hard guardrails, and models that recover equations you can check by 
 ---
 
 ## 🚀 Featured work
+
+### 📞 [VisitSure](https://github.com/HemanthKumar9512/VisitSure): voice AI agent for repair-visit confirmation
+
+[![Live demo](https://img.shields.io/badge/Live_demo-visitsure.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=white)](https://visitsure-q9od.onrender.com)
+
+<img align="right" width="300" src="https://github.com/HemanthKumar9512/VisitSure/raw/main/docs/images/laptop.png" alt="VisitSure control room after a simulated day"/>
+
+Calls tomorrow's customers in **English, Hindi and Hinglish**, confirms who will be home,
+refills cancelled slots from a waiting list, and hands safety risks to a person.
+
+- **The model understands, rules decide, the database enforces:** a LangGraph flow of calling, detail and decision agents; Gemini only extracts JSON, and plain Python policy picks every action
+- **Zero double bookings by design:** a PostgreSQL partial unique index rejects a second booking for the same technician and slot, even under simultaneous requests
+- **Measured:** 8 of 8 required scenarios pass with the real model, **93 automated tests**, 39 of 40 replies extracted with every field right, 3 of 3 danger reports caught
+- **Full simulated day:** 14 calls, 9 confirmed, 3 cancelled slots refilled, 0 double bookings
+
+`LangGraph` `Gemini` `FastAPI` `React` `PostgreSQL` `MongoDB` `RAG` `Docker`
+
+<br clear="right"/>
 
 ### ⚖️ [TaxMitra](https://github.com/HemanthKumar9512/TaxMitra): agentic RAG for Indian GST & income tax
 
@@ -80,12 +98,12 @@ Raised classification accuracy by ~15% across 3 production datasets by rebuildin
 ## 🧰 Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,postgres,mysql,mongodb,gcp,git,github,linux,ts,cpp&perline=16" alt="Tech stack icons"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,react,postgres,mongodb,docker,gcp,git,github,linux,ts,cpp&perline=16" alt="Tech stack icons"/>
 </p>
 
 | Area | Tools |
 |---|---|
-| **LLMs & agents** | LangGraph, RAG (hybrid search, reranking), Gemini, Groq, prompt engineering, LLM-as-judge evaluation |
+| **LLMs & agents** | LangGraph, LangChain, RAG (hybrid search, reranking), Gemini, Groq, structured output, human-in-the-loop handoff, LLM-as-judge evaluation |
 | **ML / DL** | PyTorch, TensorFlow, scikit-learn, neural ODEs, sparse regression (SINDy), YOLOv8, OpenCV |
-| **Retrieval** | Qdrant, sentence-transformers, BM25, cross-encoders |
-| **Engineering** | FastAPI, Docker, GitHub Actions, pytest, PostgreSQL, GCP, Oracle Cloud |
+| **Data & retrieval** | PostgreSQL, MongoDB, Qdrant, sentence-transformers, BM25, cross-encoders |
+| **Engineering** | FastAPI, React, Docker, GitHub Actions, pytest, Render, GCP, Oracle Cloud |
