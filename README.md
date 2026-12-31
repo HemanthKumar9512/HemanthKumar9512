@@ -21,7 +21,7 @@ tested rules, retrieval pipelines with ablations, and models that recover equati
 
 ### 📞 [VisitSure](https://github.com/HemanthKumar9512/VisitSure): voice AI agent for repair-visit confirmation
 
-[![Live demo](https://img.shields.io/badge/Live_demo-visitsure.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=white)](https://visitsure-q9od.onrender.com)
+[![Live demo](https://img.shields.io/badge/Live_demo-visitsure--q9od.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=white)](https://visitsure-q9od.onrender.com)
 
 <img align="right" width="300" src="https://github.com/HemanthKumar9512/VisitSure/raw/main/docs/images/laptop.png" alt="VisitSure control room after a simulated day"/>
 
@@ -39,6 +39,8 @@ refills cancelled slots from a waiting list, and hands safety risks to a person.
 
 ### ⚖️ [TaxMitra](https://github.com/HemanthKumar9512/TaxMitra): agentic RAG for Indian GST & income tax
 
+[![Live demo](https://img.shields.io/badge/Live_demo-taxmitra.streamlit.app-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://taxmitra.streamlit.app/)
+
 An assistant that answers only from **31 official government PDFs (1,405 chunks)**, cites the
 document and page for every claim, and refuses when the documents don't hold the answer.
 
@@ -52,6 +54,8 @@ document and page for every claim, and refuses when the documents don't hold the
 <br/>
 
 ### ⚛️ [PhysLaws](https://github.com/HemanthKumar9512/PhysLaws): discovering physical laws from raw video
+
+[![Live demo](https://img.shields.io/badge/Live_demo-physlaws.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=white)](https://physlaws.onrender.com)
 
 <img align="right" width="230" src="https://github.com/HemanthKumar9512/PhysLaws/raw/main/precomputed/pendulum/rollout.gif" alt="PhysLaws pendulum rollout"/>
 
@@ -68,15 +72,27 @@ and outputs the **governing equation in physical units**, with no labels.
 
 ### 🎓 [EduVerse AI](https://github.com/HemanthKumar9512/Eduverse-Application): multi-agent LLM learning platform
 
-A FastAPI backend that routes requests to 10 specialised Gemini agents (RAG tutor, document Q&A,
-career matcher, research-gap analyser), streams answers to a Next.js UI, and deploys on free tiers.
+[![Live demo](https://img.shields.io/badge/Live_demo-eduverse--application.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://eduverse-application.vercel.app)
+
+A learning platform where one FastAPI backend routes each request to the right specialist agent.
+
+- **10 specialised Gemini agents:** RAG tutor, document Q&A, career matcher, research-gap analyser and more
+- **RAG over your own PDFs:** upload, chunk, embed and search, with a TF-IDF fallback that fits a 512 MB free-tier server
+- **Production basics:** SSE streaming to a Next.js UI, JWT auth, SQLite/PostgreSQL switching, Render + Vercel deploys
 
 `FastAPI` `Gemini` `RAG` `JWT` `Next.js`
 
+<br/>
+
 ### 👁️ [OMNIVIS](https://github.com/HemanthKumar9512/OMNIVIS-App): real-time computer vision service
 
-Streams live camera frames over WebSockets through YOLOv8 detection and tracking to a React
-dashboard. Dockerised, with Prometheus metrics.
+[![Live demo](https://img.shields.io/badge/Live_demo-omnivis.onrender.com-46E3B7?style=flat-square&logo=render&logoColor=white)](https://omnivis.onrender.com)
+
+Point a camera at a scene and watch detections update live in the browser.
+
+- **Real-time pipeline:** camera frames stream over WebSockets to a FastAPI backend running YOLOv8 detection and tracking
+- **Live dashboard:** results render on a React canvas with FPS, latency and detection charts
+- **Ops-ready:** Docker Compose stack with NGINX and Prometheus metrics
 
 `YOLOv8` `OpenCV` `WebSockets` `Docker` `Prometheus`
 
